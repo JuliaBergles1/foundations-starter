@@ -1,10 +1,10 @@
 ## Homework
 
 ## Description
-For this homework, students will create a simple movie watchlist program using Python lists. The program will allow users to add movie titles to their watchlist, remove movies they have already watched, check whether a particular movie is already on the list, and see all the movies currently in their watchlist.
+For this homework, students will create a simple movie watchlist program using lists. The program will allow users to add movie titles to their watchlist, remove movies they have already watched, check whether a particular movie is already on the list, and see all the movies currently in their watchlist.
 
 ## Learning Outcomes
-- Create a list in Python.
+- Create a list
 - Use .append() to add movie titles to a list.
 - Use .remove() to remove movie titles from a list.
 - Check whether a movie is already in the list.
