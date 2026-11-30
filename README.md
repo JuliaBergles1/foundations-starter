@@ -1,19 +1,36 @@
-## Homework
+## Homework Assignment: Movie Watchlist 
 
-## Description
-For this homework, students will create a simple movie watchlist program using lists. The program will allow users to add movie titles to their watchlist, remove movies they have already watched, check whether a particular movie is already on the list, and see all the movies currently in their watchlist.
+## Overview
+In this assignment, you will create a simple movie watchlist using lists. The program will allow a user to add movies to their watchlist, remove movies they have already watched, check whether a movie is already on the list, and display selected movies. The purpose of this assignment is to practise creating and modifying lists, accessing elements in a list, and checking whether an item is contained in a list.
 
 ## Learning Outcomes
-- Create a list
-- Use .append() to add movie titles to a list.
-- Use .remove() to remove movie titles from a list.
-- Check whether a movie is already in the list.
-- Print a list to display its contents.
+By completing this assignment you should be able to:
+1. Create an empty list in Python.
+2. Add elements to a list using .append().
+3. Remove elements from a list using .remove().
+4. Check whether an element exists in a list using the in operator.
+5. Access specific elements in a list using slicing.
 
-## Homework Tasks
-Step 1: Create an empty movie watchlist
-Step 2: Create a function that asks user to input 6 movie titles and add them to the list
-Step 3: Create a function that asks the user to remove one movie from the watchlist
-Step 4: Create a function to check if a movie is already in the watchlist 
-Step 5: Create a function that only prints the first, third, and fourth movie from the watchlist
+## Instructions
+You will complete four tasks to build your movie watchlist
+### Task 1: Create your movie watchlist
+- Start with an empty list called movie_watchlist
+- Ask the user to input six movie titles
+- Add each movie title to the list
+- Display the completed watchlist
+
+### Task 2: Remove a movie
+- Ask the user to enter the title of a movie they have already watched
+- Remove that movie from the watchlist
+- Display the updated list
+
+### Task 3: Check for a movie
+- Ask the user to enter a movie title they want to search for
+- Check whether that movie is in the watchlist
+- Print a message telling the user if the movie was found or not
+
+### Task 4: Display selected movies
+- Use slicing to access the first, third, and fourth movies on the list
+- Combine the slices and display only those movies 
+
 
