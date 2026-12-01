@@ -1,4 +1,4 @@
-## Homework Assignment: Movie Watchlist 
+# Homework Assignment: Movie Watchlist 
 
 ## Overview
 In this assignment, you will create a simple movie watchlist using lists. The program will allow a user to add movies to their watchlist, remove movies they have already watched, check whether a movie is already on the list, and display selected movies. The purpose of this assignment is to practise creating and modifying lists, accessing elements in a list, and checking whether an item is contained in a list.
@@ -32,5 +32,22 @@ You will complete four tasks to build your movie watchlist
 ### Task 4: Display selected movies
 - Use slicing to access the first, third, and fourth movies on the list
 - Combine the slices and display only those movies 
+
+
+# In-Class Activity: Find the loop mistakes
+
+## Overview
+Students will work through short code examples to practise tracing loops and identifying common mistakes.
+
+## Exercises 
+
+###  Exercise 1: Trace the loop
+- Examine a basic for loop that prints the elements of a list. Students will identify how many times the loop runs, the value of the loop variable during each repetition, and the final output.
+
+### Exercise 2: Error
+- Students will examine a loop that starts at index 1 instead of index 0. They identify which list element is skipped and suggest how to correct the code.
+
+### Exercise 3: Resetting a list inside a loop
+- Students examine a loop where an empty list is created inside the loop. They predict the output and explain why only the last element remains in the list.
 
 
