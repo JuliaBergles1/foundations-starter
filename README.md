@@ -37,7 +37,7 @@ You will complete four tasks to build your movie watchlist
 # In-Class Activity: Find the loop mistakes
 
 ## Overview
-Students will work through short code examples to practise tracing loops and identifying common mistakes.
+Students will work through short code examples to practice tracing loops and identifying common mistakes.
 
 ## Exercises 
 
