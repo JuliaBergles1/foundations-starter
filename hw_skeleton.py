@@ -28,15 +28,18 @@ def print_movies():
     pass
 
 
-#add code here
 
+#Don't edit below this line
 
+def main():
+    """Calls the functions to run the movie program"""
+    print("Let's create a movie watchlist!")
+    movie_list()
+    remove_movie()
+    check_movie()
+    print_movies()
 
-
-
-
-
-#DO NOT EDIT BELOW THIS LINE
+    print("The End")
 
 if __name__ == "__main__":
     main()
