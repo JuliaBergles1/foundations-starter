@@ -33,3 +33,7 @@ You will complete four tasks to build your movie watchlist
 - Use slicing to access the first, third, and fourth movies on the list
 - Combine the slices and display only those movies 
 
+## How to Run the Code
+- Download the Python files from this repository.
+- Open hw_skeleton.py in Thonny to view the starter code.
+
